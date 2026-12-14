@@ -1,1 +1,2 @@
-# bootstrap-studreg-dashboard
+# Student Registration Dashboard Page
+Bootstrap Class 1
